@@ -1,6 +1,6 @@
 import { useState } from 'react';
 
-const BACKEND_URL = 'http://localhost:4000';
+const BACKEND_URL = 'https://ibm-telemtry-backend.onrender.com';
 
 const ReporteExcel = () => {
     const [startDate, setStartDate] = useState('');
